@@ -1,0 +1,132 @@
+{
+  "type": "spacecraft_planets:cryon",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "spacecraft_planets:cryon_tundra",
+          "parameters": {
+            "temperature": [
+              -2,
+              0.0
+            ],
+            "humidity": [
+              -2,
+              0.0
+            ],
+            "continentalness": [
+              -2.0,
+              2.0
+            ],
+            "erosion": [
+              -2.0,
+              2.0
+            ],
+            "depth": [
+              -2.0,
+              2.0
+            ],
+            "weirdness": [
+              -2.0,
+              2.0
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "spacecraft_planets:cryon_glacier",
+          "parameters": {
+            "temperature": [
+              0.0,
+              2
+            ],
+            "humidity": [
+              -2,
+              0.0
+            ],
+            "continentalness": [
+              -2.0,
+              2.0
+            ],
+            "erosion": [
+              -2.0,
+              2.0
+            ],
+            "depth": [
+              -2.0,
+              2.0
+            ],
+            "weirdness": [
+              -2.0,
+              2.0
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "spacecraft_planets:cryon_crystal_forest",
+          "parameters": {
+            "temperature": [
+              -2,
+              0.0
+            ],
+            "humidity": [
+              0.0,
+              2
+            ],
+            "continentalness": [
+              -2.0,
+              2.0
+            ],
+            "erosion": [
+              -2.0,
+              2.0
+            ],
+            "depth": [
+              -2.0,
+              2.0
+            ],
+            "weirdness": [
+              -2.0,
+              2.0
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "spacecraft_planets:cryon_aurora_basin",
+          "parameters": {
+            "temperature": [
+              0.0,
+              2
+            ],
+            "humidity": [
+              0.0,
+              2
+            ],
+            "continentalness": [
+              -2.0,
+              2.0
+            ],
+            "erosion": [
+              -2.0,
+              2.0
+            ],
+            "depth": [
+              -2.0,
+              2.0
+            ],
+            "weirdness": [
+              -2.0,
+              2.0
+            ],
+            "offset": 0.0
+          }
+        }
+      ]
+    },
+    "settings": "spacecraft_planets:cryon"
+  }
+}

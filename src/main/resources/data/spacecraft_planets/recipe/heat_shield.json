@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " C ",
+    "COC",
+    " C "
+  ],
+  "key": {
+    "C": "spacecraft_planets:ember_core",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "spacecraft_planets:heat_shield",
+    "count": 1
+  }
+}

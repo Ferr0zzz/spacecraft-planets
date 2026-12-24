@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BB",
+    "BB"
+  ],
+  "key": {
+    "B": "spacecraft_planets:cryon_frost"
+  },
+  "result": {
+    "id": "spacecraft_planets:cryon_bricks",
+    "count": 4
+  }
+}

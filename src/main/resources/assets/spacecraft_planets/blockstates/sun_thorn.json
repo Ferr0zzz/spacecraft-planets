@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "spacecraft_planets:block/sun_thorn"
+    }
+  }
+}

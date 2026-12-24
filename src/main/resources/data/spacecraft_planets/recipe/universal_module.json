@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SFM",
+    "UDL",
+    "RA "
+  ],
+  "key": {
+    "R": "spacecraft_planets:dune_heart",
+    "S": "spacecraft_planets:spore_heart",
+    "F": "spacecraft_planets:frost_heart",
+    "D": "minecraft:diamond_block",
+    "M": "spacecraft_planets:magma_heart",
+    "A": "spacecraft_planets:abyss_heart",
+    "U": "spacecraft_planets:umbra_heart",
+    "L": "spacecraft_planets:lunar_heart"
+  },
+  "result": {
+    "id": "spacecraft_planets:universal_module",
+    "count": 1
+  }
+}

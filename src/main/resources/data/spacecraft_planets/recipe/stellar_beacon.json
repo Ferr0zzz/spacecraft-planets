@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FFF",
+    "FDF",
+    "FEF"
+  ],
+  "key": {
+    "F": "spacecraft_planets:signal_fragment",
+    "D": "minecraft:diamond_block",
+    "E": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "spacecraft_planets:stellar_beacon",
+    "count": 1
+  }
+}

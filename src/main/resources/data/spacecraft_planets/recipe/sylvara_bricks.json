@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BB",
+    "BB"
+  ],
+  "key": {
+    "B": "spacecraft_planets:sylvara_moss"
+  },
+  "result": {
+    "id": "spacecraft_planets:sylvara_bricks",
+    "count": 4
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "spacecraft_planets:block/pyrax_ash_top",
+    "side": "spacecraft_planets:block/pyrax_ash_side",
+    "bottom": "spacecraft_planets:block/pyrax_ash_bottom"
+  }
+}

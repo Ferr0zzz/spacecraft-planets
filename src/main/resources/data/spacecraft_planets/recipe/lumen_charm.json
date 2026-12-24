@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " V ",
+    "VGV",
+    " V "
+  ],
+  "key": {
+    "V": "spacecraft_planets:void_shard",
+    "G": "minecraft:glowstone"
+  },
+  "result": {
+    "id": "spacecraft_planets:lumen_charm",
+    "count": 1
+  }
+}

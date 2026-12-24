@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " S ",
+    "SWS",
+    " S "
+  ],
+  "key": {
+    "S": "spacecraft_planets:cryo_shard",
+    "W": "minecraft:white_wool"
+  },
+  "result": {
+    "id": "spacecraft_planets:thermal_liner",
+    "count": 1
+  }
+}

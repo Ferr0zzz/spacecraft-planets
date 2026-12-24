@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "spacecraft_planets:block/aridia_sand_top",
+    "side": "spacecraft_planets:block/aridia_sand_side",
+    "bottom": "spacecraft_planets:block/aridia_sand_bottom"
+  }
+}

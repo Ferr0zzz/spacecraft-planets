@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "spacecraft_planets:block/sylvara_log"
+    },
+    "axis=x": {
+      "model": "spacecraft_planets:block/sylvara_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "spacecraft_planets:block/sylvara_log_horizontal",
+      "x": 90
+    }
+  }
+}

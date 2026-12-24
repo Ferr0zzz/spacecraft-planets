@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "spacecraft_planets:block/pyrax_pillar_end",
+    "side": "spacecraft_planets:block/pyrax_pillar_side"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "CSC",
+    " R "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "C": "minecraft:copper_ingot",
+    "S": "minecraft:spyglass",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "spacecraft_planets:signal_scanner",
+    "count": 1
+  }
+}

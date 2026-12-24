@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GRG",
+    " G "
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "R": "spacecraft_planets:solar_amber"
+  },
+  "result": {
+    "id": "spacecraft_planets:aridia_lamp",
+    "count": 4
+  }
+}

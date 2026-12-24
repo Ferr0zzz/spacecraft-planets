@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BB",
+    "BB"
+  ],
+  "key": {
+    "B": "spacecraft_planets:umbra_soil"
+  },
+  "result": {
+    "id": "spacecraft_planets:umbra_bricks",
+    "count": 4
+  }
+}

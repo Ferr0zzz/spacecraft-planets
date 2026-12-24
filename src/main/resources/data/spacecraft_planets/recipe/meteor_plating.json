@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " H ",
+    "HIH",
+    " H "
+  ],
+  "key": {
+    "H": "spacecraft_planets:helium_pearl",
+    "I": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "spacecraft_planets:meteor_plating",
+    "count": 1
+  }
+}

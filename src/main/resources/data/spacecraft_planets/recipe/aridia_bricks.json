@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BB",
+    "BB"
+  ],
+  "key": {
+    "B": "spacecraft_planets:aridia_sand"
+  },
+  "result": {
+    "id": "spacecraft_planets:aridia_bricks",
+    "count": 4
+  }
+}

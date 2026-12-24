@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GRG",
+    " G "
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "R": "spacecraft_planets:ember_core"
+  },
+  "result": {
+    "id": "spacecraft_planets:pyrax_lamp",
+    "count": 4
+  }
+}

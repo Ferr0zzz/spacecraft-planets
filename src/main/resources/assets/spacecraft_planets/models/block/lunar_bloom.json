@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "spacecraft_planets:block/lunar_bloom"
+  }
+}

@@ -1,0 +1,21 @@
+{
+	"required": true,
+	"package": "com.spacecraftplanets.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"GravityFieldMixin",
+		"AtmosphereModelMixin",
+		"EntityGravityMixin",
+		"BreathabilityMixin",
+		"GpsServiceMixin",
+		"ModTagsMixin",
+		"AsteroidFieldMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"client": [
+		"EarthTexturesMixin",
+		"SpaceSkyRendererMixin"
+	]
+}

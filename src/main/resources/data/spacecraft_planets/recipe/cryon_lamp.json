@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GRG",
+    " G "
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "R": "spacecraft_planets:cryo_shard"
+  },
+  "result": {
+    "id": "spacecraft_planets:cryon_lamp",
+    "count": 4
+  }
+}

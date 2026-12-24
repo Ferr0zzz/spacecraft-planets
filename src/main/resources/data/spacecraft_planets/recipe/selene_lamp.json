@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GRG",
+    " G "
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "R": "spacecraft_planets:helium_pearl"
+  },
+  "result": {
+    "id": "spacecraft_planets:selene_lamp",
+    "count": 4
+  }
+}
